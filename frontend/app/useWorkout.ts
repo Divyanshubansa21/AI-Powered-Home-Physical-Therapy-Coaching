@@ -2,7 +2,10 @@
 
 import { useEffect, useRef, useState } from "react";
 
-const api = "/api";
+const api = process.env.NEXT_PUBLIC_API_URL ||
+  (process.env.NODE_ENV === "production"
+    ? "https://ai-powered-home-physical-therapy-coaching.onrender.com"
+    : "/api");
 
 export type Metrics = {
   exercise: string;

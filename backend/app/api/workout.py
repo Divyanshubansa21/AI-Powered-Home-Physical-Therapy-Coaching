@@ -21,7 +21,12 @@ def save_workout(summary):
 async def workout(socket: WebSocket, exercise_id: str):
     exercise = {"squat": "SQUAT", "bicep-curl": "BICEP CURL"}.get(exercise_id)
     origin = socket.headers.get("origin")
-    if not exercise or origin not in (None, "http://localhost:3000", "http://127.0.0.1:3000"):
+    if not exercise or origin not in (
+        None,
+        "http://localhost:3000",
+        "http://127.0.0.1:3000",
+        "https://ai-powered-home-therapy.vercel.app",
+    ):
         await socket.close(code=1008)
         return
 
