@@ -68,7 +68,7 @@ export function useWorkout(selectedExercise: string) {
         if (mounted) setApiOnline(false);
       }
       try {
-        const response = await fetch(api + "/sessions", { cache: "no-store" });
+        const response = await fetch(api + "/sessions/", { cache: "no-store" });
         if (!response.ok) throw Error();
         const rows = await response.json();
         if (mounted) { setSessions(rows); setHistoryError(false); }
