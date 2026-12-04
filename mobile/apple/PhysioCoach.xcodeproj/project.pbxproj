@@ -1,0 +1,31 @@
+// !$*UTF8*$!
+{
+  archiveVersion = 1;
+  classes = {};
+  objectVersion = 56;
+  objects = {
+    000000000000000000000001 = { isa = PBXProject; buildConfigurationList = 000000000000000000000010; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base); mainGroup = 000000000000000000000002; productRefGroup = 000000000000000000000003; projectDirPath = ""; projectRoot = ""; targets = (000000000000000000000004); };
+    000000000000000000000002 = { isa = PBXGroup; children = (000000000000000000000005,000000000000000000000006,000000000000000000000007,000000000000000000000008,000000000000000000000003); sourceTree = "<group>"; };
+    000000000000000000000003 = { isa = PBXGroup; children = (000000000000000000000009); name = Products; sourceTree = "<group>"; };
+    000000000000000000000004 = { isa = PBXNativeTarget; buildConfigurationList = 000000000000000000000011; buildPhases = (00000000000000000000000A,00000000000000000000000B,00000000000000000000000C); buildRules = (); dependencies = (); name = PhysioCoach; productName = PhysioCoach; productReference = 000000000000000000000009; productType = "com.apple.product-type.application"; };
+    000000000000000000000005 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhysioCoach.swift; sourceTree = "<group>"; };
+    000000000000000000000006 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraFeed.swift; sourceTree = "<group>"; };
+    000000000000000000000007 = { isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+    000000000000000000000008 = { isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+    000000000000000000000009 = { isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PhysioCoach.app; sourceTree = BUILT_PRODUCTS_DIR; };
+    00000000000000000000000A = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (00000000000000000000000D,00000000000000000000000E); runOnlyForDeploymentPostprocessing = 0; };
+    00000000000000000000000B = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+    00000000000000000000000C = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (00000000000000000000000F); runOnlyForDeploymentPostprocessing = 0; };
+    00000000000000000000000D = { isa = PBXBuildFile; fileRef = 000000000000000000000005; };
+    00000000000000000000000E = { isa = PBXBuildFile; fileRef = 000000000000000000000006; };
+    00000000000000000000000F = { isa = PBXBuildFile; fileRef = 000000000000000000000007; };
+    000000000000000000000010 = { isa = XCConfigurationList; buildConfigurations = (000000000000000000000012,000000000000000000000013); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+    000000000000000000000011 = { isa = XCConfigurationList; buildConfigurations = (000000000000000000000014,000000000000000000000015); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+    000000000000000000000012 = { isa = XCBuildConfiguration; buildSettings = { SDKROOT = iphoneos; SWIFT_VERSION = 5.0; IPHONEOS_DEPLOYMENT_TARGET = 16.0; CLANG_ENABLE_MODULES = YES; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug; };
+    000000000000000000000013 = { isa = XCBuildConfiguration; buildSettings = { SDKROOT = iphoneos; SWIFT_VERSION = 5.0; IPHONEOS_DEPLOYMENT_TARGET = 16.0; CLANG_ENABLE_MODULES = YES; }; name = Release; };
+    000000000000000000000014 = { isa = XCBuildConfiguration; buildSettings = { PRODUCT_NAME = PhysioCoach; PRODUCT_BUNDLE_IDENTIFIER = com.physiocoach.offline; TARGETED_DEVICE_FAMILY = 1; INFOPLIST_FILE = Info.plist; CODE_SIGN_STYLE = Automatic; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)","@executable_path/Frameworks"); }; name = Debug; };
+    000000000000000000000015 = { isa = XCBuildConfiguration; buildSettings = { PRODUCT_NAME = PhysioCoach; PRODUCT_BUNDLE_IDENTIFIER = com.physiocoach.offline; TARGETED_DEVICE_FAMILY = 1; INFOPLIST_FILE = Info.plist; CODE_SIGN_STYLE = Automatic; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)","@executable_path/Frameworks"); }; name = Release; };
+  };
+  rootObject = 000000000000000000000001;
+}
+
